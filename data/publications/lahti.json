@@ -17694,5 +17694,97 @@
     "title-short": "Prebiotic xylo-oligosaccharides for alleviation of hepatic steatosis",
     "type": "article-journal",
     "volume": "3"
+  },
+  {
+    "DOI": "10.64898/2026.11.30.26369059",
+    "author": [
+      {
+        "family": "Korteniemi",
+        "given": "Jenni"
+      },
+      {
+        "family": "Perasto",
+        "given": "Laura"
+      },
+      {
+        "family": "Bastiaanssen",
+        "given": "Thomaz F. S."
+      },
+      {
+        "family": "Lukkarinen",
+        "given": "Minna"
+      },
+      {
+        "family": "Karlsson",
+        "given": "Hasse"
+      },
+      {
+        "family": "Bayal",
+        "given": "Nitin"
+      },
+      {
+        "family": "Lamichhane",
+        "given": "Santosh"
+      },
+      {
+        "family": "Isokääntä",
+        "given": "Heidi"
+      },
+      {
+        "family": "Munukka",
+        "given": "Eveliina"
+      },
+      {
+        "family": "Paul",
+        "given": "Abhijit"
+      },
+      {
+        "family": "Dickens",
+        "given": "Alex"
+      },
+      {
+        "family": "Yada",
+        "given": "Akie"
+      },
+      {
+        "family": "Nordenswan",
+        "given": "Elisabeth"
+      },
+      {
+        "family": "Takio",
+        "given": "Fiia"
+      },
+      {
+        "family": "Korja",
+        "given": "Riikka"
+      },
+      {
+        "family": "Lahti",
+        "given": "Leo"
+      },
+      {
+        "family": "Karlsson",
+        "given": "Linnea"
+      },
+      {
+        "family": "Aatsinki",
+        "given": "Anna-Katariina"
+      }
+    ],
+    "container-title": "medRxiv",
+    "id": "Korteniemi2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "keyword": "bioscience",
+    "status": "preprint",
+    "title": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood: The FinnBrain birth cohort study",
+    "title-short": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood",
+    "type": "article-journal"
   }
 ]
