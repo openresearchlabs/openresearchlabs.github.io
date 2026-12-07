@@ -55,15 +55,22 @@ Write one DOI per line to `email-dois.txt`.
 
 ## 4. Hand over
 
-    python3 publist_candidates.py --extra-dois email-dois.txt -o candidates.bib
+    python3 publist_candidates.py --extra-dois email-dois.txt -o candidates.bib \
+        --updates updates.bib
 
 The same filters then apply: anything already in lahti.bib by DOI or title,
 any conference abstract, any correction, and anything without LL in the
-author list is dropped, with the reason printed.
+author list is dropped, with the reason printed. One exception: when the
+title matches a placeholder entry (in press, submitted, preprint, or a
+peer-reviewed entry without a DOI), the published version is not dropped but
+written to `updates.bib`, to complete that entry in place, with the same key.
 
 ## 5. Review
 
-`candidates.bib` is a draft, never a commit. Every entry carries TODO lines
+`candidates.bib` and `updates.bib` are drafts, never commits. An update keeps
+the entry's key, type, pubclass and keywords and takes the published
+metadata (authors, journal, volume, number, pages, month, doi); it drops
+`pubstate` and any preprint-DOI `annote`. Every entry carries TODO lines
 for the fields metadata cannot decide: `pubclass`, `keywords`, and `group`
 for software. Move the entries you want into lahti.bib by hand, then run
 `~/Seafile/Team/publication-list.sh` and push.
