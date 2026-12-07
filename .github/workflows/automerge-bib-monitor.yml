@@ -3,8 +3,8 @@ name: Auto-merge bib monitor PRs
 # Merges the pull requests that the daily Claude bib monitor opens on
 # bib-monitor/* branches, once "Convert .bib to .json" has pushed the updated
 # lahti.json to the branch and the site still builds. Other pull requests are
-# left alone. A PR that touches anything other than lahti.bib and lahti.json
-# is not merged and has to be reviewed by hand.
+# left alone. A PR that touches anything other than lahti.bib, lahti.json
+# and scripts/distinct.txt is not merged and has to be reviewed by hand.
 
 on:
   workflow_run:
@@ -41,11 +41,11 @@ jobs:
           fi
           head=$(gh pr view "$pr" --json headRefOid --jq .headRefOid)
           others=$(gh pr view "$pr" --json files --jq '.files[].path' |
-            grep -vxE 'content/publication_resources/bibtex/lahti\.bib|data/publications/lahti\.json' || true)
+            grep -vxE 'content/publication_resources/bibtex/lahti\.bib|content/publication_resources/bibtex/scripts/distinct\.txt|data/publications/lahti\.json' || true)
           if [ -n "$others" ]; then
             echo "::warning::PR #$pr changes other files, leaving it for review:"
             echo "$others"
-            gh pr comment "$pr" --body "Not auto-merged: this PR changes files other than lahti.bib and lahti.json. Please review by hand."
+            gh pr comment "$pr" --body "Not auto-merged: this PR changes files other than lahti.bib, lahti.json and distinct.txt. Please review by hand."
             exit 0
           fi
           echo "number=$pr" >> "$GITHUB_OUTPUT"
