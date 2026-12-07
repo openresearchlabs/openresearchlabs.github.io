@@ -27,14 +27,22 @@ without a DOI -- is a placeholder, and when the published version turns up it is
 UPDATE to that entry (same key) instead. Placeholders are also looked up on
 Crossref by title every run, so they are completed even when ORCID never
 lists the published DOI. `--updates` writes those drafts to their own file.
+
+Titles change between versions, so exact matching misses some. Pairs whose
+titles are merely similar -- two entries in lahti.bib, or a proposed
+candidate and an entry -- are reported as POSSIBLE DUPLICATES, for a person
+to decide: distinct works, or one replacing the other. A pair judged
+distinct goes into distinct.txt and is not raised again. `--duplicates`
+writes the list to its own file.
 """
 import argparse, html, json, os, re, subprocess, sys, time, unicodedata
-import urllib.parse
+import difflib, itertools, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BIB = os.path.join(HERE, os.pardir, "lahti.bib")
 ORCID = "0000-0001-5537-637X"
 DECLINED = os.path.join(HERE, "declined.txt")
+DISTINCT = os.path.join(HERE, "distinct.txt")
 ME = "Lahti"
 UA = "publist-candidates (mailto:leo.lahti@iki.fi)"
 
@@ -117,6 +125,97 @@ def is_placeholder(block):
     if state in PENDING or cls in PENDING:
         return True
     return cls in PEER_REVIEWED and not (field(block, "doi") or "").strip()
+
+
+# ------------------------------------------------------ possible duplicates
+
+# Software, data, talks, theses and blogs legitimately share a paper's title
+# ("Data for: ...", a package and its article): never compared.
+NOT_COMPARED = {"i1", "i2", "g", "e1"}
+STOPWORDS = set("a an the of in and for with to on from by at as is are its "
+                "using via".split())
+
+
+def surnames(authors):
+    """Normalised surnames of a bibtex 'and'-joined or CSL author list."""
+    out = []
+    for a in authors:
+        n = norm(a).split()
+        if n:
+            out.append(n[-1])
+    return out
+
+
+def work(ident, title, authors, cls, pending):
+    names = surnames(authors)
+    return {"id": ident, "title": title, "norm": norm(title),
+            "words": {w for w in norm(title).split() if w not in STOPWORDS},
+            "first": names[0] if names else "",
+            "coauthors": set(names) - {ME.lower()},
+            "cls": cls, "pending": pending}
+
+
+def bib_work(block):
+    authors = re.split(r"\s+and\s+", field(block, "author") or "")
+    cls = (field(block, "pubclass") or "").strip().lower()
+    state = (field(block, "pubstate") or "").strip().lower()
+    return work(bib_key(block), field(block, "title") or "", authors, cls,
+                state in PENDING or cls in PENDING)
+
+
+def csl_work(c):
+    authors = ["%s %s" % (a.get("given") or "", a.get("family") or "")
+               for a in c.get("author") or []]
+    return work((c.get("DOI") or "").lower(), c.get("title") or "", authors,
+                "", c.get("type") == "posted-content")
+
+
+def similar(x, y):
+    """Title similarity in [0, 1] if x and y may be versions of one work,
+    else None. Identical titles are handled elsewhere, as updates."""
+    if x["cls"] in NOT_COMPARED or y["cls"] in NOT_COMPARED:
+        return None
+    if not x["words"] or not y["words"] or x["norm"] == y["norm"]:
+        return None
+    if not x["coauthors"] & y["coauthors"] and x["coauthors"] and y["coauthors"]:
+        return None
+    if len(x["words"] & y["words"]) / len(x["words"] | y["words"]) < 0.4:
+        return None
+    r = difflib.SequenceMatcher(None, x["norm"], y["norm"]).ratio()
+    if r >= 0.8:
+        return r
+    # a manuscript retitled on its way to print: same first author, and one
+    # of the two is still a preprint or in press
+    if (r >= 0.65 and x["first"] and x["first"] == y["first"]
+            and (x["pending"] or y["pending"])):
+        return r
+    return None
+
+
+def load_distinct():
+    """Pairs a person has judged to be distinct works: keys or DOIs."""
+    out = set()
+    if os.path.exists(DISTINCT):
+        for line in open(DISTINCT, encoding="utf-8"):
+            ids = line.split("#")[0].split()
+            if len(ids) == 2:
+                out.add(frozenset(i.lower() for i in ids))
+    return out
+
+
+def possible_duplicates(entries, candidates, distinct):
+    """[(ratio, a, b)]: entry pairs within lahti.bib, then candidate-entry
+    pairs, minus those recorded in distinct.txt."""
+    out = []
+    pairs = list(itertools.combinations(entries, 2))
+    pairs += [(c, e) for c in candidates for e in entries]
+    for a, b in pairs:
+        if frozenset((a["id"].lower(), b["id"].lower())) in distinct:
+            continue
+        r = similar(a, b)
+        if r is not None:
+            out.append((r, a, b))
+    return sorted(out, key=lambda x: -x[0])
 
 
 # -------------------------------------------------------------- the filters
@@ -326,6 +425,8 @@ def main():
     ap.add_argument("-o", "--output", help="write the drafts here")
     ap.add_argument("--updates", metavar="FILE",
                     help="write drafts that complete existing entries here")
+    ap.add_argument("--duplicates", metavar="FILE",
+                    help="write possible duplicates, for a decision, here")
     args = ap.parse_args()
 
     blocks = bib_entries(args.bib)
@@ -393,6 +494,18 @@ def main():
         print("    %s %s" % ((c.get("container-title") or "-")[:52],
                              (c.get("issued", {}).get("date-parts") or [[None]])[0]))
 
+    dups = possible_duplicates([bib_work(b) for b in blocks],
+                               [csl_work(c) for _, c, _ in proposed],
+                               load_distinct())
+    dup_lines = []
+    for r, a, b in dups:
+        dup_lines.append("- `%s` and `%s` (title similarity %.2f)\n"
+                         "    - %s\n    - %s"
+                         % (a["id"], b["id"], r, a["title"], b["title"]))
+    print("\n=== possible duplicates (%d) ===" % len(dups))
+    for line in dup_lines:
+        print("  " + line.replace("\n", "\n  "))
+
     print("\n=== skipped (%d) ===" % len(skipped))
     for d, c, reason in sorted(skipped, key=lambda x: x[2]):
         title = (c.get("title") if isinstance(c, dict) else "") or ""
@@ -416,6 +529,10 @@ def main():
             for d, c, reason in proposed:
                 fh.write(draft(c, reason) + "\n\n")
         sys.stderr.write("wrote %s\n" % args.output)
+    if args.duplicates and dup_lines:
+        with open(args.duplicates, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(dup_lines) + "\n")
+        sys.stderr.write("wrote %s\n" % args.duplicates)
     if args.updates and updates:
         with open(args.updates, "w", encoding="utf-8") as fh:
             fh.write("%% Published versions of placeholder entries in lahti.bib,"

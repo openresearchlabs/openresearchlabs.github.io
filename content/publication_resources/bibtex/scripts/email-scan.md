@@ -65,6 +65,13 @@ title matches a placeholder entry (in press, submitted, preprint, or a
 peer-reviewed entry without a DOI), the published version is not dropped but
 written to `updates.bib`, to complete that entry in place, with the same key.
 
+Titles that are similar but not identical -- a manuscript retitled between
+preprint and print, or a conference paper and its journal version -- are
+listed as possible duplicates (`--duplicates duplicates.md`). They are never
+merged automatically: a person decides "replace <old> <new>" (one work: the
+old key takes the new metadata, the other entry goes) or "distinct <a> <b>"
+(two works: the pair goes into `distinct.txt` and is not raised again).
+
 ## 5. Review
 
 `candidates.bib` and `updates.bib` are drafts, never commits. An update keeps
