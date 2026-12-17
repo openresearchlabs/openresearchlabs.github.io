@@ -2529,6 +2529,7 @@
       ]
     },
     "keyword": "bioscience",
+    "status": "in press",
     "title": "BioSIFTR: Functional inference from shallow shotgun sequencing using biome-specific genome catalogues benchmarked in gut microbiomes",
     "title-short": "BioSIFTR",
     "type": "article-journal"
@@ -17568,14 +17569,16 @@
     "volume": "48"
   },
   {
+    "DOI": "10.1016/j.celrep.2026.118342",
+    "ISSN": "2211-1247",
     "author": [
-      {
-        "family": "Yap",
-        "given": "Polly Soo Xi"
-      },
       {
         "family": "Yeo",
         "given": "Li-Fang"
+      },
+      {
+        "family": "Yap",
+        "given": "Polly Soo Xi"
       },
       {
         "family": "Loganathan",
@@ -17612,17 +17615,20 @@
     ],
     "container-title": "Cell Reports",
     "id": "Yap2026",
+    "issue": "12",
     "issued": {
       "date-parts": [
         [
-          2026
+          2026,
+          11
         ]
       ]
     },
     "keyword": "bioscience",
-    "status": "in press",
+    "page": "118342",
     "title": "A framework for gut microbiome and resistome research in Indigenous Orang Asli communities of Peninsular Malaysia",
-    "type": "article-journal"
+    "type": "article-journal",
+    "volume": "45"
   },
   {
     "DOI": "10.1038/s44355-026-00066-y",
@@ -17695,25 +17701,95 @@
     "volume": "3"
   },
   {
-    "URL": "https://fennicahub.github.io/fennica-statistical-programming-lesson",
+    "DOI": "10.64898/2026.11.30.26369059",
     "author": [
+      {
+        "family": "Korteniemi",
+        "given": "Jenni"
+      },
+      {
+        "family": "Perasto",
+        "given": "Laura"
+      },
+      {
+        "family": "Bastiaanssen",
+        "given": "Thomaz F. S."
+      },
+      {
+        "family": "Lukkarinen",
+        "given": "Minna"
+      },
+      {
+        "family": "Karlsson",
+        "given": "Hasse"
+      },
+      {
+        "family": "Bayal",
+        "given": "Nitin"
+      },
+      {
+        "family": "Lamichhane",
+        "given": "Santosh"
+      },
+      {
+        "family": "Isokääntä",
+        "given": "Heidi"
+      },
+      {
+        "family": "Munukka",
+        "given": "Eveliina"
+      },
+      {
+        "family": "Paul",
+        "given": "Abhijit"
+      },
+      {
+        "family": "Dickens",
+        "given": "Alex"
+      },
+      {
+        "family": "Yada",
+        "given": "Akie"
+      },
+      {
+        "family": "Nordenswan",
+        "given": "Elisabeth"
+      },
+      {
+        "family": "Takio",
+        "given": "Fiia"
+      },
+      {
+        "family": "Korja",
+        "given": "Riikka"
+      },
       {
         "family": "Lahti",
         "given": "Leo"
+      },
+      {
+        "family": "Karlsson",
+        "given": "Linnea"
+      },
+      {
+        "family": "Aatsinki",
+        "given": "Anna-Katariina"
       }
     ],
-    "id": "Lahti2026fennicalesson",
+    "container-title": "medRxiv",
+    "id": "Korteniemi2026",
     "issued": {
       "date-parts": [
         [
-          2026
+          2026,
+          12
         ]
       ]
     },
-    "keyword": "dh",
-    "note": "Online training material, not peer reviewed",
-    "publisher": "GitHub Pages",
-    "title": "Fennica statistical programming lesson",
-    "type": ""
+    "keyword": "bioscience",
+    "status": "preprint",
+    "title": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood: The FinnBrain birth cohort study",
+    "title-short": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood",
+    "type": "article-journal"
   }
 ]

@@ -1,0 +1,6 @@
+# Pairs that look like versions of one work but are distinct publications,
+# so publist_candidates.py does not raise them as possible duplicates again.
+# One pair per line: two bibtex keys, or a DOI and a key, separated by space.
+# Comments after # are kept for the reason.
+#
+#   Laitinen2021 Laitinen2022   # conference paper and journal article
