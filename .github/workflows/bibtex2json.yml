@@ -25,3 +25,23 @@ jobs:
           git add ./data/publications/
           git commit data/publications/lahti.json -m 'bibtex2json update' || echo "No changes to commit"
           git push origin || echo "No changes to commit"
+      # pandoc lowercases unbraced words in titles ("in R" -> "in r"). Check
+      # the titles this push changed. On a branch a finding fails the run, so
+      # "Auto-merge bib monitor PRs" does not merge it; on master it only warns.
+      - name: Check title capitalisation
+        run: |
+          bib=content/publication_resources/bibtex/lahti.bib
+          if [ "$GITHUB_REF_NAME" = master ]; then
+            base="${{ github.event.before }}"; flag=--warn-only
+          else
+            base=master; flag=
+          fi
+          if git fetch -q --depth=1 origin "$base" &&
+             git show FETCH_HEAD:"$bib" > "$RUNNER_TEMP/base.bib"; then
+            python3 content/publication_resources/bibtex/scripts/check_title_case.py \
+              --base "$RUNNER_TEMP/base.bib" $flag "$bib"
+          else
+            echo "::warning::No base version of lahti.bib; checking all titles"
+            python3 content/publication_resources/bibtex/scripts/check_title_case.py \
+              --warn-only "$bib"
+          fi
