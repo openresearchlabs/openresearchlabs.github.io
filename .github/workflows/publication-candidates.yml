@@ -1,7 +1,10 @@
 name: Find new publications
 
 # Looks for LL's publications that lahti.bib does not have yet (ORCID,
-# Crossref, arXiv) and lists them in one open issue labelled bib-candidates.
+# Crossref, arXiv), and for the published versions of placeholder entries
+# already in it (in press, preprint, or peer-reviewed without a DOI), and
+# pairs of entries with similar titles that may be versions of one work, and
+# lists all three in one open issue labelled bib-candidates.
 # It never edits lahti.bib: the daily Claude bib monitor reads the issue and
 # opens a pull request with finished entries, which automerge-bib-monitor.yml
 # merges once the site builds.
@@ -26,7 +29,8 @@ jobs:
         run: |
           python3 recent_dois.py --days 60 > recent-dois.txt
           python3 publist_candidates.py --extra-dois recent-dois.txt \
-            -o candidates.bib > report.txt
+            -o candidates.bib --updates updates.bib \
+            --duplicates duplicates.md > report.txt
           cat report.txt
 
       - name: Update the bib-candidates issue
@@ -39,7 +43,8 @@ jobs:
           issue=$(gh issue list --label bib-candidates --state open \
             --json number --jq '.[0].number')
 
-          if [ ! -s candidates.bib ]; then
+          if [ ! -s candidates.bib ] && [ ! -s updates.bib ] \
+             && [ ! -s duplicates.md ]; then
             if [ -n "$issue" ]; then
               gh issue close "$issue" --comment "No candidates left on $(date -I)."
             fi
@@ -54,10 +59,41 @@ jobs:
             echo "Not yours, or not to be listed? Add the DOI to"
             echo "\`content/publication_resources/bibtex/scripts/declined.txt\`."
             echo
-            echo '```bibtex'
-            cat candidates.bib
-            echo '```'
-            echo
+            if [ -s candidates.bib ]; then
+              echo "## New publications"
+              echo
+              echo '```bibtex'
+              cat candidates.bib
+              echo '```'
+              echo
+            fi
+            if [ -s updates.bib ]; then
+              echo "## Needs update: published versions of existing entries"
+              echo
+              echo "Each block completes the lahti.bib entry with the same key, in"
+              echo "place. Do not add these as new entries."
+              echo
+              echo '```bibtex'
+              cat updates.bib
+              echo '```'
+              echo
+            fi
+            if [ -s duplicates.md ]; then
+              echo "## Possible duplicates: decision needed"
+              echo
+              echo "These titles are similar but not identical, so they may be two"
+              echo "versions of one work. For each pair, reply to the bib monitor's"
+              echo "email (or send a mail with BIB: in the subject) with one of:"
+              echo
+              echo "- \`replace <old> <new>\`: one work; the old entry keeps its key and"
+              echo "  takes the new version's metadata, and the other is removed"
+              echo "- \`distinct <a> <b>\`: two works; the pair is added to"
+              echo "  \`content/publication_resources/bibtex/scripts/distinct.txt\` and"
+              echo "  not raised again"
+              echo
+              cat duplicates.md
+              echo
+            fi
             echo '<details><summary>Full report</summary>'
             echo
             echo '```text'
