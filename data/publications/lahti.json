@@ -11377,6 +11377,8 @@
     "type": "paper-conference"
   },
   {
+    "DOI": "10.1007/978-3-030-01768-2_3",
+    "ISSN": "0302-9743",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2018-Lahti-IDA.pdf",
     "author": [
       {
@@ -11395,6 +11397,7 @@
     },
     "keyword": "openscience",
     "note": "Conference proceedings.",
+    "page": "31-39",
     "publisher": "Springer Nature",
     "publisher-place": "India",
     "title": "Open data science",
@@ -11402,6 +11405,8 @@
     "volume": "11191"
   },
   {
+    "DOI": "10.1007/978-3-030-01768-2_16",
+    "ISSN": "0302-9743",
     "URL": "https://github.com/velait/OUP",
     "author": [
       {
@@ -11424,6 +11429,7 @@
     },
     "keyword": "datascience",
     "note": "Conference proceedings.",
+    "page": "188-199",
     "publisher": "Springer",
     "publisher-place": "India",
     "title": "A hierarchical Ornstein-Uhlenbeck model for stochastic time series analysis",
@@ -11738,6 +11744,8 @@
     "volume": "105"
   },
   {
+    "DOI": "10.32614/rj-2017-019",
+    "ISSN": "2073-4859",
     "URL": "https://journal.r-project.org/archive/2017/RJ-2017-019/index.html",
     "annote": "R package homepage URL: http://ropengov.github.io/eurostat/",
     "author": [
@@ -13926,6 +13934,7 @@
     "type": ""
   },
   {
+    "DOI": "10.1109/mlsp.2009.5306192",
     "URL": "http://arxiv.org/abs/1101.5919",
     "author": [
       {
@@ -14214,6 +14223,7 @@
     "type": "report"
   },
   {
+    "DOI": "10.1007/978-3-540-30115-8_37",
     "author": [
       {
         "family": "Sinkkonen",
@@ -15555,6 +15565,7 @@
     "type": ""
   },
   {
+    "DOI": "10.29085/9781783306602.004",
     "ISBN": "978-1-78330-658-9",
     "author": [
       {
@@ -15656,6 +15667,7 @@
     },
     "keyword": "dh",
     "note": "Chapter 2. DARIAH Bibliographical Data Working Group",
+    "page": "19-44",
     "publisher": "Facet Publishing",
     "publisher-place": "London",
     "title": "Effects of open science and the digital transformation on the bibliographical data landscape",
