@@ -9881,6 +9881,8 @@
     "type": "article-journal"
   },
   {
+    "DOI": "10.5617/dhnbpub.11180",
+    "ISSN": "2704-1441",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2020-Makela-DHN.pdf",
     "author": [
       {
@@ -10649,6 +10651,8 @@
     "type": "paper-conference"
   },
   {
+    "DOI": "10.5617/dhnbpub.11132",
+    "ISSN": "2704-1441",
     "URL": "http://ceur-ws.org/Vol-2365/07-TwinTalks-DHN2019_paper_7.pdf",
     "author": [
       {
@@ -10822,6 +10826,8 @@
     "type": "article-journal"
   },
   {
+    "DOI": "10.5617/dhnbpub.11118",
+    "ISSN": "2704-1441",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2019-Tolonen-DHN.pdf",
     "author": [
       {
@@ -10865,6 +10871,7 @@
       ]
     },
     "keyword": "dh",
+    "page": "450-456",
     "publisher-place": "Copenhagen",
     "title": "Scaling up bibliographic data science",
     "type": "paper-conference"
