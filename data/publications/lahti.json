@@ -10413,6 +10413,9 @@
     "volume": "22"
   },
   {
+    "DOI": "10.23847/isbn.9789525995404",
+    "ISBN": "978-952-5995-40-4",
+    "URL": "https://edition.fi/tsv/catalog/book/66",
     "author": [
       {
         "literal": "Expert Panel in Open Education (Open Science Coordination in Finland)"
@@ -10430,8 +10433,8 @@
     "keyword": "openscience",
     "publisher": "Committee for Public Information (TJNK) and Federation of Finnish Learned Societies (TSV).",
     "publisher-place": "Helsinki, Finland",
-    "title": "National policy and executive plan by the higher education and research community for 2021-2025 - policy component 1: Open access to educational resources.",
-    "title-short": "National policy and executive plan by the higher education and research community for 2021-2025 - policy component 1",
+    "title": "Open education and educational resources. National policy and executive plan by the higher education and research community for 2021-2025. Policy component 1: Open access to educational resources",
+    "title-short": "Open education and educational resources. National policy and executive plan by the higher education and research community for 2021-2025. Policy component 1",
     "type": "report",
     "volume": "16"
   },
@@ -10898,6 +10901,7 @@
   {
     "DOI": "10.1093/femsec/fiz096",
     "ISSN": "1574-6941",
+    "URL": "https://academic.oup.com/femsec/article/95/8/fiz096/5531306",
     "author": [
       {
         "family": "Stolaki",
@@ -11010,6 +11014,7 @@
     "type": "article-journal"
   },
   {
+    "URL": "https://communities.springernature.com/posts/integrating-open-science-in-the-humanities-the-case-of-computational-history",
     "author": [
       {
         "family": "Tolonen",
@@ -11024,12 +11029,13 @@
     "issued": {
       "date-parts": [
         [
-          2019
+          2019,
+          11
         ]
       ]
     },
     "keyword": "dh",
-    "note": "Scientific Data Blog, Better Science through Better Data (#scidata19",
+    "note": "Scientific Data Blog, Better Science through Better Data (#scidata19)",
     "publisher": "Springer Nature",
     "title": "Integrating open science in the humanities: The case of computational history",
     "title-short": "Integrating open science in the humanities",
@@ -11867,27 +11873,6 @@
     "volume": "41"
   },
   {
-    "author": [
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "id": "Lahti2015sosiaalinenk",
-    "issued": {
-      "date-parts": [
-        [
-          2015
-        ]
-      ]
-    },
-    "keyword": "openscience",
-    "note": "Blog",
-    "publisher": "Open Science Initiative of the Ministry of Education and Culture",
-    "title": "Sosiaalinen koodailu ja avoin tiede",
-    "type": "article-journal"
-  },
-  {
     "DOI": "10.12688/f1000research.5686.2",
     "ISSN": "2046-1402",
     "author": [
@@ -12714,27 +12699,6 @@
     "volume": "53"
   },
   {
-    "author": [
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "id": "Lahti2013sotkanet",
-    "issued": {
-      "date-parts": [
-        [
-          2013
-        ]
-      ]
-    },
-    "keyword": "datascience",
-    "note": "Blog",
-    "publisher": "Helsinki Region Infoshare",
-    "title": "Sotkanet-indikaattorit sorvi-työkalupakkiin",
-    "type": "article-journal"
-  },
-  {
     "DOI": "10.1093/nar/gkt229",
     "ISSN": "1362-4962",
     "author": [
@@ -12879,6 +12843,7 @@
   {
     "DOI": "10.1016/j.ygeno.2013.01.001",
     "ISSN": "0888-7543",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0888754313000025",
     "author": [
       {
         "family": "Sarhadi",
@@ -12990,32 +12955,9 @@
     "volume": "3"
   },
   {
-    "author": [
-      {
-        "family": "Lehtomäki",
-        "given": "Joona"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "id": "Lehtomaki2012",
-    "issued": {
-      "date-parts": [
-        [
-          2012
-        ]
-      ]
-    },
-    "keyword": "openscience",
-    "publisher": "Elinympäristön tietopalvelut",
-    "title": "Avoin data, välineet ja haasteet",
-    "type": "article-journal"
-  },
-  {
     "DOI": "10.1111/j.1469-0691.2012.03855.x",
     "ISSN": "1198-743X",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S1198743X14609629",
     "author": [
       {
         "family": "Salonen",
@@ -13607,7 +13549,7 @@
   {
     "DOI": "10.1093/bioinformatics/btq500",
     "ISSN": "1367-4811",
-    "URL": "http://bioinformatics.oxfordjournals.org/content/early/2010/09/02/bioinformatics.btq500.abstract.html?ijkey=N1zzjtUBRng3wCM&keytype=ref",
+    "URL": "https://academic.oup.com/bioinformatics/article/26/21/2713/213021",
     "annote": "ArXiv: http://arxiv.org/abs/1202.0501; R/Matlab source code http://netpro.r-forge.r-project.org",
     "author": [
       {
@@ -13769,6 +13711,7 @@
   {
     "DOI": "10.1038/modpathol.2010.146",
     "ISSN": "0893-3952",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0893395222026357",
     "author": [
       {
         "family": "Mosakhani",
