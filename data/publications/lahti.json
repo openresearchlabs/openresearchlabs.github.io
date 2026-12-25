@@ -10988,6 +10988,7 @@
     "volume": "52"
   },
   {
+    "URL": "https://blogs.helsinki.fi/thinkopen/open-science-infrastructures-in-the-humanities-greetings-from-dariah-in-paris/",
     "author": [
       {
         "family": "Lahti",
@@ -10995,7 +10996,7 @@
       },
       {
         "family": "Paavolainen",
-        "given": "Mikko"
+        "given": "Maija"
       }
     ],
     "id": "Lahti2018openscience",
@@ -11003,14 +11004,14 @@
       "date-parts": [
         [
           2018,
-          8
+          9
         ]
       ]
     },
     "keyword": "dh",
     "note": "Blog",
     "publisher": "ThinkOpen Blog, University of Helsinki",
-    "title": "Open science infrastructures in the humanities?",
+    "title": "Open science infrastructures in the humanities? Greetings from DARIAH in Paris",
     "type": "article-journal"
   },
   {
@@ -14525,6 +14526,7 @@
     "type": "report"
   },
   {
+    "URL": "https://research.utu.fi/converis/portal/detail/Publication/68536715?lang=en_GB",
     "author": [
       {
         "literal": "International Campaign to Abolish Nuclear Weapons (ICAN)"
