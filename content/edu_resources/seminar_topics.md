@@ -152,7 +152,7 @@ Statistics and Computing.
 
 A hierarchical Ornstein-Uhlenbeck model for stochastic time series analysis.
 Ville Laitinen and Leo Lahti.
-Advances in Intelligent Data Analysis XVII. Lecture Notes in Computer Science 11191., Springer, India, 2018. Conference proceedings. https://openresearchlabs.github.io/publications/papers/2018-Laitinen-IDA.pdf
+Advances in Intelligent Data Analysis XVII. Lecture Notes in Computer Science 11191., Springer, India, 2018. Conference proceedings. https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/Laitinen2018.pdf
 
 
 ### Session 11: Gaussian processes
