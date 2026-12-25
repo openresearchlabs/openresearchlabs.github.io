@@ -13433,6 +13433,7 @@
         "given": "Samuel"
       }
     ],
+    "container-title": "Machine learning for systems biology workshop, ISMB",
     "id": "Lahti2011ismb",
     "issued": {
       "date-parts": [
@@ -13442,9 +13443,9 @@
       ]
     },
     "keyword": "bioscience",
-    "note": "Machine Learning for Systems Biology workshop, ISMB, Vienna, Austria",
+    "publisher-place": "Vienna, Austria",
     "title": "Probabilistic dependency models for data integration in functional genomics",
-    "type": ""
+    "type": "paper-conference"
   },
   {
     "DOI": "10.1109/TCBB.2009.38",
