@@ -35,6 +35,11 @@ candidate and an entry -- are reported as POSSIBLE DUPLICATES, for a person
 to decide: distinct works, or one replacing the other. A pair judged
 distinct goes into distinct.txt and is not raised again. `--duplicates`
 writes the list to its own file.
+
+Every preprint is screened against all of lahti.bib in this way, by shared
+co-authors as well as by title. One that may be a version of a recorded work
+is listed as a possible duplicate only, and is not proposed until the pair is
+in distinct.txt. If it is the same work, its DOI goes into declined.txt.
 """
 import argparse, html, json, os, re, subprocess, sys, time, unicodedata
 import difflib, itertools, urllib.parse
@@ -171,6 +176,16 @@ def csl_work(c):
                 "", c.get("type") == "posted-content")
 
 
+def same_team_and_topic(x, y):
+    """At least half of the co-authors and of the title words are shared,
+    counted against the shorter list: titles, author lists and even the
+    first author can change between a preprint and its published version."""
+    def shared(a, b):
+        return len(a & b) / min(len(a), len(b)) if a and b else 0
+    return (shared(x["coauthors"], y["coauthors"]) >= 0.5
+            and shared(x["words"], y["words"]) >= 0.5)
+
+
 def similar(x, y):
     """Title similarity in [0, 1] if x and y may be versions of one work,
     else None. Identical titles are handled elsewhere, as updates."""
@@ -180,9 +195,11 @@ def similar(x, y):
         return None
     if not x["coauthors"] & y["coauthors"] and x["coauthors"] and y["coauthors"]:
         return None
+    r = difflib.SequenceMatcher(None, x["norm"], y["norm"]).ratio()
+    if (x["pending"] or y["pending"]) and same_team_and_topic(x, y):
+        return r
     if len(x["words"] & y["words"]) / len(x["words"] | y["words"]) < 0.4:
         return None
-    r = difflib.SequenceMatcher(None, x["norm"], y["norm"]).ratio()
     if r >= 0.8:
         return r
     # a manuscript retitled on its way to print: same first author, and one
@@ -491,6 +508,20 @@ def main():
             (d, c, reason))
         time.sleep(0.15)
 
+    dups = possible_duplicates([bib_work(b) for b in blocks],
+                               [csl_work(c) for _, c, _ in proposed],
+                               load_distinct())
+    # a preprint that may be a version of a recorded work waits for a decision
+    matches = {}
+    for _, a, b in dups:
+        matches.setdefault(a["id"].lower(), []).append(b["id"])
+    held = [x for x in proposed if x[1].get("type") == "posted-content"
+            and (x[1].get("DOI") or "").lower() in matches]
+    proposed = [x for x in proposed if x not in held]
+    skipped += [(d, c, "possible preprint of "
+                 + ", ".join(matches[(c.get("DOI") or "").lower()]))
+                for d, c, _ in held]
+
     print("\n=== proposed (%d) ===" % len(proposed))
     for d, c, reason in sorted(proposed, key=lambda x: str(x[1].get("container-title"))):
         print("\n  %s  [%s]" % (d, reason))
@@ -505,9 +536,6 @@ def main():
         print("    %s %s" % ((c.get("container-title") or "-")[:52],
                              (c.get("issued", {}).get("date-parts") or [[None]])[0]))
 
-    dups = possible_duplicates([bib_work(b) for b in blocks],
-                               [csl_work(c) for _, c, _ in proposed],
-                               load_distinct())
     dup_lines = []
     for r, a, b in dups:
         dup_lines.append("- `%s` and `%s` (title similarity %.2f)\n"
