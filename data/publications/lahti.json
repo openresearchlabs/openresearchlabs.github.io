@@ -7321,7 +7321,7 @@
     "volume": "18"
   },
   {
-    "DOI": "10.1007/978-3-031-15034-0",
+    "DOI": "10.1007/978-3-031-15034-0_13",
     "ISSN": "0302-9743",
     "URL": "https://arxiv.org/abs/2205.07576",
     "author": [
@@ -9274,6 +9274,7 @@
     "type": "chapter"
   },
   {
+    "ISSN": "1613-0073",
     "URL": "http://ceur-ws.org/Vol-2989/short_paper9.pdf",
     "author": [
       {
@@ -9289,7 +9290,47 @@
         "given": "Leo"
       }
     ],
+    "collection-title": "CEUR workshop proceedings",
     "container-title": "Proc. CEUR Workshop Proceedings on Computational Humanities Research",
+    "editor": [
+      {
+        "family": "Ehrmann",
+        "given": "Maud"
+      },
+      {
+        "family": "Karsdorp",
+        "given": "Folgert"
+      },
+      {
+        "family": "Wevers",
+        "given": "Melvin"
+      },
+      {
+        "family": "Andrews",
+        "given": "Tara Lee"
+      },
+      {
+        "family": "Burghardt",
+        "given": "Manuel"
+      },
+      {
+        "family": "Kestemont",
+        "given": "Mike"
+      },
+      {
+        "family": "Manjavacas",
+        "given": "Enrique"
+      },
+      {
+        "family": "Piotrowski",
+        "given": "Michael"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Zundert",
+        "given": "Joris"
+      }
+    ],
     "id": "Tiihonen2021",
     "issued": {
       "date-parts": [
@@ -9300,8 +9341,8 @@
       ]
     },
     "keyword": "dh",
-    "note": "In M Ehrmann, F Karsdorp et al. (eds).",
     "page": "39-48",
+    "publisher": "CEUR-WS.org",
     "publisher-place": "Aachen",
     "title": "Probabilistic analysis of early modern British book prices",
     "type": "paper-conference",
@@ -9709,6 +9750,7 @@
     "volume": "8"
   },
   {
+    "ISSN": "1613-0073",
     "URL": "http://ceur-ws.org/Vol-2723/short46.pdf",
     "author": [
       {
@@ -9754,7 +9796,7 @@
       ]
     },
     "keyword": "dh",
-    "page": "80-89",
+    "page": "280-289",
     "publisher": "CEUR-WS.org",
     "publisher-place": "Amsterdam, The Netherlands",
     "title": "Quantifying bias and uncertainty in historical data collections with probabilistic programming",
@@ -9881,6 +9923,8 @@
     "type": "article-journal"
   },
   {
+    "DOI": "10.5617/dhnbpub.11180",
+    "ISSN": "1613-0073",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2020-Makela-DHN.pdf",
     "author": [
       {
@@ -9889,7 +9933,7 @@
       },
       {
         "family": "Lagus",
-        "given": "K."
+        "given": "Krista"
       },
       {
         "family": "Lahti",
@@ -9905,15 +9949,15 @@
       },
       {
         "family": "Hämäläinen",
-        "given": "M."
+        "given": "Mika"
       },
       {
         "family": "Kaislaniemi",
-        "given": "S."
+        "given": "Samuli"
       },
       {
         "family": "Nevalainen",
-        "given": "T."
+        "given": "Terttu"
       }
     ],
     "collection-title": "CEUR workshop proceedings",
@@ -9947,6 +9991,8 @@
     "keyword": "dh",
     "note": "Selected as the best long paper in DHN2020.",
     "page": "81-96",
+    "publisher": "CEUR-WS.org",
+    "publisher-place": "Riga, Latvia",
     "title": "Wrangling with non-standard data",
     "type": "paper-conference",
     "volume": "2612"
@@ -10460,6 +10506,8 @@
     "volume": "80"
   },
   {
+    "DOI": "10.5617/dhnbpub.11096",
+    "ISSN": "1613-0073",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2019-Hill-DHN.pdf",
     "author": [
       {
@@ -10510,6 +10558,7 @@
     "keyword": "dh",
     "note": "Best paper award.",
     "page": "201-219",
+    "publisher": "CEUR-WS.org",
     "publisher-place": "Copenhagen",
     "title": "Reconstructing intellectual networks: From the ESTC’s bibliographic metadata to historical material",
     "title-short": "Reconstructing intellectual networks",
@@ -10517,36 +10566,7 @@
     "volume": "2364"
   },
   {
-    "DOI": "10.34894/IWQ5BO",
-    "author": [
-      {
-        "family": "Ijaz",
-        "given": "Ali Zeeshan"
-      },
-      {
-        "family": "Roivainen",
-        "given": "Hege"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2019)",
-    "id": "Ijaz2019dh",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "title": "Analytical edition detection in bibliographic metadata",
-    "type": "paper-conference"
-  },
-  {
-    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2019-Ijaz-RDHum.pdf",
+    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/Ijaz2019rdhum.pdf",
     "author": [
       {
         "family": "Ijaz",
@@ -10649,6 +10669,8 @@
     "type": "paper-conference"
   },
   {
+    "DOI": "10.5617/dhnbpub.11132",
+    "ISSN": "1613-0073",
     "URL": "http://ceur-ws.org/Vol-2365/07-TwinTalks-DHN2019_paper_7.pdf",
     "author": [
       {
@@ -10698,6 +10720,7 @@
     },
     "keyword": "dh",
     "page": "55-66",
+    "publisher": "CEUR-WS.org",
     "publisher-place": "Copenhagen",
     "title": "Interdisciplinary collaboration in studying newspaper materiality",
     "type": "paper-conference",
@@ -10822,6 +10845,8 @@
     "type": "article-journal"
   },
   {
+    "DOI": "10.5617/dhnbpub.11118",
+    "ISSN": "1613-0073",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2019-Tolonen-DHN.pdf",
     "author": [
       {
@@ -10841,6 +10866,7 @@
         "given": "Leo"
       }
     ],
+    "collection-title": "CEUR workshop proceedings",
     "container-title": "Proceedings of the digital humanities in the nordics (DHN2019)",
     "editor": [
       {
@@ -10865,53 +10891,12 @@
       ]
     },
     "keyword": "dh",
+    "page": "450-456",
+    "publisher": "CEUR-WS.org",
     "publisher-place": "Copenhagen",
     "title": "Scaling up bibliographic data science",
-    "type": "paper-conference"
-  },
-  {
-    "author": [
-      {
-        "family": "Vaara",
-        "given": "Ville"
-      },
-      {
-        "family": "Ijaz",
-        "given": "Ali Zeeshan"
-      },
-      {
-        "family": "Tiihonen",
-        "given": "Iiro"
-      },
-      {
-        "family": "Hengchen",
-        "given": "Simon"
-      },
-      {
-        "family": "Kanner",
-        "given": "Antti"
-      },
-      {
-        "family": "Säily",
-        "given": "Tanja"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2019)",
-    "id": "Vaara2019",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "title": "The emerging paradigm of bibliographic data science",
-    "type": "paper-conference"
+    "type": "paper-conference",
+    "volume": "2364"
   },
   {
     "DOI": "10.1093/femsec/fiz096",
@@ -11331,6 +11316,7 @@
     "volume": "44"
   },
   {
+    "DOI": "10.5281/zenodo.8421733",
     "author": [
       {
         "family": "Hill",
@@ -11349,19 +11335,33 @@
         "given": "Ville"
       },
       {
-        "family": "Mäkelä",
-        "given": "Eetu"
-      },
-      {
         "family": "Lahti",
         "given": "Leo"
+      },
+      {
+        "family": "Mäkelä",
+        "given": "Eetu"
       },
       {
         "family": "Tolonen",
         "given": "Mikko"
       }
     ],
-    "container-title": "Proceedings of the digital humanities in the nordics conference",
+    "container-title": "DHN2018 book of abstracts",
+    "editor": [
+      {
+        "family": "Mäkelä",
+        "given": "Eetu"
+      },
+      {
+        "family": "Tolonen",
+        "given": "Mikko"
+      },
+      {
+        "family": "Tuominen",
+        "given": "Jouni"
+      }
+    ],
     "id": "Hill2018",
     "issued": {
       "date-parts": [
@@ -11377,6 +11377,8 @@
     "type": "paper-conference"
   },
   {
+    "DOI": "10.1007/978-3-030-01768-2_3",
+    "ISSN": "0302-9743",
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2018-Lahti-IDA.pdf",
     "author": [
       {
@@ -11395,6 +11397,7 @@
     },
     "keyword": "openscience",
     "note": "Conference proceedings.",
+    "page": "31-39",
     "publisher": "Springer Nature",
     "publisher-place": "India",
     "title": "Open data science",
@@ -11402,6 +11405,8 @@
     "volume": "11191"
   },
   {
+    "DOI": "10.1007/978-3-030-01768-2_16",
+    "ISSN": "0302-9743",
     "URL": "https://github.com/velait/OUP",
     "author": [
       {
@@ -11424,6 +11429,7 @@
     },
     "keyword": "datascience",
     "note": "Conference proceedings.",
+    "page": "188-199",
     "publisher": "Springer",
     "publisher-place": "India",
     "title": "A hierarchical Ornstein-Uhlenbeck model for stochastic time series analysis",
@@ -11738,6 +11744,8 @@
     "volume": "105"
   },
   {
+    "DOI": "10.32614/rj-2017-019",
+    "ISSN": "2073-4859",
     "URL": "https://journal.r-project.org/archive/2017/RJ-2017-019/index.html",
     "annote": "R package homepage URL: http://ropengov.github.io/eurostat/",
     "author": [
@@ -11860,44 +11868,6 @@
     "title-short": "Intestinal microbiome landscaping",
     "type": "article-journal",
     "volume": "41"
-  },
-  {
-    "URL": "http://dh2016.adho.org/abstracts/9",
-    "author": [
-      {
-        "family": "Tolonen",
-        "given": "Mikko"
-      },
-      {
-        "family": "Ilomäki",
-        "given": "Niko"
-      },
-      {
-        "family": "Roivainen",
-        "given": "Hege"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Digital humanities 2016",
-    "id": "Tolonen2016",
-    "issued": {
-      "date-parts": [
-        [
-          2016,
-          7
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "page": "383-385",
-    "publisher": "Jagiellonian University & Pedagogical University, Kraków",
-    "publisher-place": "Krakow, Poland",
-    "title": "Printing in a periphery: A quantitative study of Finnish knowledge production, 1640-1828",
-    "title-short": "Printing in a periphery",
-    "type": "paper-conference"
   },
   {
     "author": [
@@ -12568,7 +12538,7 @@
     "keyword": "bioscience",
     "note": "Critical Assessment of Massive Data Analysis (CAMDA) workshop",
     "page": "130-136",
-    "title": "Systematic use of computational methods allows stratifying treatment responders in glioblastoma multiforme",
+    "title": "Systematic use of computational methods allows stratification of treatment responders in glioblastoma multiforme",
     "type": "article-journal",
     "volume": "1"
   },
@@ -12978,15 +12948,16 @@
   {
     "DOI": "10.4230/DagRep.3.5.78",
     "ISSN": "2192-5283",
-    "URL": "http://drops.dagstuhl.de/opus/volltexte/2013/4179",
-    "annote": "Keywords: Bioinformatics, Chemoinformatics, Machine learning, Statistics, Interdisciplinary applications. Short abstract for the Dagstuhl seminar.",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/DagRep.3.5.78",
     "author": [
       {
         "family": "Lahti",
         "given": "Leo"
       }
     ],
-    "container-title": "Dagstuhl Reports",
+    "collection-number": "5",
+    "collection-title": "Dagstuhl reports",
+    "container-title": "Computational methods aiding early-stage drug design (Dagstuhl seminar 13212)",
     "editor": [
       {
         "family": "Bender",
@@ -13006,7 +12977,6 @@
       }
     ],
     "id": "Lahti2013intestinal",
-    "issue": "5",
     "issued": {
       "date-parts": [
         [
@@ -13015,12 +12985,11 @@
       ]
     },
     "keyword": "bioscience",
-    "page": "78-94",
-    "publisher": "Schloss Dagstuhl–Leibniz-Zentrum fuer Informatik",
+    "page": "86",
+    "publisher": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
     "publisher-place": "Dagstuhl, Germany",
-    "title": "Intestinal microbiota, individuality and health. In: Computational methods aiding early-stage drug design (dagstuhl seminar 13212)",
-    "title-short": "Intestinal microbiota, individuality and health. In",
-    "type": "article-journal",
+    "title": "Intestinal microbiota, individuality and health",
+    "type": "chapter",
     "volume": "3"
   },
   {
@@ -13321,7 +13290,7 @@
     "volume": "35"
   },
   {
-    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2011-Faisal-NIPS.pdf",
+    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/Faisal2011.pdf",
     "author": [
       {
         "family": "Faisal",
@@ -13453,7 +13422,7 @@
     "type": ""
   },
   {
-    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2011-MLSB-Lahti.pdf",
+    "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/Lahti2011ismb.pdf",
     "author": [
       {
         "family": "Lahti",
@@ -13464,6 +13433,7 @@
         "given": "Samuel"
       }
     ],
+    "container-title": "Machine learning for systems biology workshop, ISMB",
     "id": "Lahti2011ismb",
     "issued": {
       "date-parts": [
@@ -13473,9 +13443,9 @@
       ]
     },
     "keyword": "bioscience",
-    "note": "Machine Learning for Systems Biology workshop, ISMB, Vienna, Austria",
+    "publisher-place": "Vienna, Austria",
     "title": "Probabilistic dependency models for data integration in functional genomics",
-    "type": ""
+    "type": "paper-conference"
   },
   {
     "DOI": "10.1109/TCBB.2009.38",
@@ -13926,6 +13896,7 @@
     "type": ""
   },
   {
+    "DOI": "10.1109/mlsp.2009.5306192",
     "URL": "http://arxiv.org/abs/1101.5919",
     "author": [
       {
@@ -14214,6 +14185,7 @@
     "type": "report"
   },
   {
+    "DOI": "10.1007/978-3-540-30115-8_37",
     "author": [
       {
         "family": "Sinkkonen",
@@ -15555,6 +15527,7 @@
     "type": ""
   },
   {
+    "DOI": "10.29085/9781783306602.004",
     "ISBN": "978-1-78330-658-9",
     "author": [
       {
@@ -15656,6 +15629,7 @@
     },
     "keyword": "dh",
     "note": "Chapter 2. DARIAH Bibliographical Data Working Group",
+    "page": "19-44",
     "publisher": "Facet Publishing",
     "publisher-place": "London",
     "title": "Effects of open science and the digital transformation on the bibliographical data landscape",
@@ -17265,80 +17239,6 @@
     "title": "Book printing in Latin and vernacular languages in Northern Europe, 1500–1800",
     "type": "chapter",
     "volume": "19"
-  },
-  {
-    "URL": "https://dh2020.adho.org/wp-content/uploads/2020/07/555_DatadrivenanalysisofcanonicalworksinearlymodernBritain.html",
-    "author": [
-      {
-        "family": "Tolonen",
-        "given": "Mikko"
-      },
-      {
-        "family": "Hill",
-        "given": "Mark J."
-      },
-      {
-        "family": "Ijaz",
-        "given": "Ali Zeeshan"
-      },
-      {
-        "family": "Vaara",
-        "given": "Ville"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2020)",
-    "id": "Tolonen2020dh",
-    "issued": {
-      "date-parts": [
-        [
-          2020,
-          7
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "publisher-place": "Ottawa",
-    "title": "Data-driven analysis of canonical works in early modern Britain",
-    "type": "paper-conference"
-  },
-  {
-    "URL": "https://dh2020.adho.org/wp-content/uploads/2020/07/585_BookprintingandtheriseofthevernacularinEurope15001820.html",
-    "author": [
-      {
-        "family": "Marjanen",
-        "given": "Jani"
-      },
-      {
-        "family": "Roivainen",
-        "given": "Hege"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      },
-      {
-        "family": "Tolonen",
-        "given": "Mikko"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2020)",
-    "id": "Marjanen2020dh",
-    "issued": {
-      "date-parts": [
-        [
-          2020,
-          7
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "publisher-place": "Ottawa",
-    "title": "Book printing and the rise of the vernacular in Europe, 1500–1820",
-    "type": "paper-conference"
   },
   {
     "DOI": "10.1016/j.lanmic.2026.101525",

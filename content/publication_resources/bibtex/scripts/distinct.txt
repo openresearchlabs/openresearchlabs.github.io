@@ -4,3 +4,5 @@
 # Comments after # are kept for the reason.
 #
 #   Laitinen2021 Laitinen2022   # conference paper and journal article
+
+Laitinen2021 Laitinen2022   # journal article (univariate) and CMSB paper (multivariate)

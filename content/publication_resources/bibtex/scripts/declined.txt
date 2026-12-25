@@ -12,7 +12,6 @@
 10.23847/tsv.440
 
 # same work, recorded under another DOI
-10.5617/dhnbpub.11096
 10.48550/arxiv.2212.12550
 
 # a namesake: another Leo Lahti, in antenna research
