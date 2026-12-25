@@ -10928,6 +10928,7 @@
     "volume": "2364"
   },
   {
+    "DOI": "10.34894/PHAAEK",
     "author": [
       {
         "family": "Vaara",
@@ -10940,10 +10941,6 @@
       {
         "family": "Tiihonen",
         "given": "Iiro"
-      },
-      {
-        "family": "Hengchen",
-        "given": "Simon"
       },
       {
         "family": "Kanner",
@@ -11389,6 +11386,7 @@
     "volume": "44"
   },
   {
+    "DOI": "10.5281/zenodo.8421733",
     "author": [
       {
         "family": "Hill",
@@ -11407,19 +11405,33 @@
         "given": "Ville"
       },
       {
-        "family": "Mäkelä",
-        "given": "Eetu"
-      },
-      {
         "family": "Lahti",
         "given": "Leo"
+      },
+      {
+        "family": "Mäkelä",
+        "given": "Eetu"
       },
       {
         "family": "Tolonen",
         "given": "Mikko"
       }
     ],
-    "container-title": "Proceedings of the digital humanities in the nordics conference",
+    "container-title": "DHN2018 book of abstracts",
+    "editor": [
+      {
+        "family": "Mäkelä",
+        "given": "Eetu"
+      },
+      {
+        "family": "Tolonen",
+        "given": "Mikko"
+      },
+      {
+        "family": "Tuominen",
+        "given": "Jouni"
+      }
+    ],
     "id": "Hill2018",
     "issued": {
       "date-parts": [
