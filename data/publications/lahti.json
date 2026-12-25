@@ -10566,35 +10566,6 @@
     "volume": "2364"
   },
   {
-    "DOI": "10.34894/IWQ5BO",
-    "author": [
-      {
-        "family": "Ijaz",
-        "given": "Ali Zeeshan"
-      },
-      {
-        "family": "Roivainen",
-        "given": "Hege"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2019)",
-    "id": "Ijaz2019dh",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "title": "Analytical edition detection in bibliographic metadata",
-    "type": "paper-conference"
-  },
-  {
     "URL": "https://github.com/openresearchlabs/openresearchlabs.github.io/blob/master/content/publication_resources/papers/2019-Ijaz-RDHum.pdf",
     "author": [
       {
@@ -10926,47 +10897,6 @@
     "title": "Scaling up bibliographic data science",
     "type": "paper-conference",
     "volume": "2364"
-  },
-  {
-    "DOI": "10.34894/PHAAEK",
-    "author": [
-      {
-        "family": "Vaara",
-        "given": "Ville"
-      },
-      {
-        "family": "Ijaz",
-        "given": "Ali Zeeshan"
-      },
-      {
-        "family": "Tiihonen",
-        "given": "Iiro"
-      },
-      {
-        "family": "Kanner",
-        "given": "Antti"
-      },
-      {
-        "family": "Säily",
-        "given": "Tanja"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Proceedings of the digital humanities (DH2019)",
-    "id": "Vaara2019",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "title": "The emerging paradigm of bibliographic data science",
-    "type": "paper-conference"
   },
   {
     "DOI": "10.1093/femsec/fiz096",
@@ -11938,44 +11868,6 @@
     "title-short": "Intestinal microbiome landscaping",
     "type": "article-journal",
     "volume": "41"
-  },
-  {
-    "URL": "http://dh2016.adho.org/abstracts/9",
-    "author": [
-      {
-        "family": "Tolonen",
-        "given": "Mikko"
-      },
-      {
-        "family": "Ilomäki",
-        "given": "Niko"
-      },
-      {
-        "family": "Roivainen",
-        "given": "Hege"
-      },
-      {
-        "family": "Lahti",
-        "given": "Leo"
-      }
-    ],
-    "container-title": "Digital humanities 2016",
-    "id": "Tolonen2016",
-    "issued": {
-      "date-parts": [
-        [
-          2016,
-          7
-        ]
-      ]
-    },
-    "keyword": "dh",
-    "page": "383-385",
-    "publisher": "Jagiellonian University & Pedagogical University, Kraków",
-    "publisher-place": "Krakow, Poland",
-    "title": "Printing in a periphery: A quantitative study of Finnish knowledge production, 1640-1828",
-    "title-short": "Printing in a periphery",
-    "type": "paper-conference"
   },
   {
     "author": [
