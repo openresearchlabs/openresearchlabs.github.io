@@ -12,7 +12,6 @@
 10.23847/tsv.440
 
 # same work, recorded under another DOI
-10.5617/dhnbpub.11096
 10.48550/arxiv.2212.12550
 
 # a namesake: another Leo Lahti, in antenna research
@@ -23,3 +22,6 @@
 
 # namesake: Lauri Lahti (Aalto), Molecular Neurobiology
 10.1007/s12035-025-05475-3
+
+# preprint of EscobarZepeda2025, under an earlier title
+10.1101/2025.06.16.659887
