@@ -13044,15 +13044,16 @@
   {
     "DOI": "10.4230/DagRep.3.5.78",
     "ISSN": "2192-5283",
-    "URL": "http://drops.dagstuhl.de/opus/volltexte/2013/4179",
-    "annote": "Keywords: Bioinformatics, Chemoinformatics, Machine learning, Statistics, Interdisciplinary applications. Short abstract for the Dagstuhl seminar.",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/DagRep.3.5.78",
     "author": [
       {
         "family": "Lahti",
         "given": "Leo"
       }
     ],
-    "container-title": "Dagstuhl Reports",
+    "collection-number": "5",
+    "collection-title": "Dagstuhl reports",
+    "container-title": "Computational methods aiding early-stage drug design (Dagstuhl seminar 13212)",
     "editor": [
       {
         "family": "Bender",
@@ -13072,7 +13073,6 @@
       }
     ],
     "id": "Lahti2013intestinal",
-    "issue": "5",
     "issued": {
       "date-parts": [
         [
@@ -13081,12 +13081,11 @@
       ]
     },
     "keyword": "bioscience",
-    "page": "78-94",
-    "publisher": "Schloss Dagstuhl–Leibniz-Zentrum fuer Informatik",
+    "page": "86",
+    "publisher": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
     "publisher-place": "Dagstuhl, Germany",
-    "title": "Intestinal microbiota, individuality and health. In: Computational methods aiding early-stage drug design (dagstuhl seminar 13212)",
-    "title-short": "Intestinal microbiota, individuality and health. In",
-    "type": "article-journal",
+    "title": "Intestinal microbiota, individuality and health",
+    "type": "chapter",
     "volume": "3"
   },
   {
