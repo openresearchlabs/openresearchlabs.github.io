@@ -22,6 +22,3 @@
 
 # namesake: Lauri Lahti (Aalto), Molecular Neurobiology
 10.1007/s12035-025-05475-3
-
-# preprint of EscobarZepeda2025, under an earlier title
-10.1101/2025.06.16.659887

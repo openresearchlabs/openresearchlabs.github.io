@@ -18,7 +18,8 @@ A candidate is skipped when it is:
   - already in lahti.bib, by DOI or by title
   - a conference abstract, unless it is a full proceedings paper
   - a correction, erratum or author correction
-  - a preprint of something already recorded
+  - a preprint of something already recorded: same title, or linked by
+    Crossref to a published DOI in lahti.bib (this catches retitled papers)
 Every skip is reported with its reason, so the rules can be argued with.
 
 A title match is not always a skip. An entry recorded before it was
@@ -267,6 +268,13 @@ def load_declined():
     return out
 
 
+def published_dois(c):
+    """DOIs that a preprint's own metadata names as its published version."""
+    links = (c.get("relation") or {}).get("is-preprint-of") or []
+    return {(x.get("id") or "").strip().lower() for x in links
+            if x.get("id-type") == "doi"}
+
+
 def classify(c, bib_dois, bib_titles, declined=frozenset()):
     """(verdict, reason). verdict is 'propose', 'update' or 'skip'.
 
@@ -279,6 +287,9 @@ def classify(c, bib_dois, bib_titles, declined=frozenset()):
     title = c.get("title") or ""
     if doi in bib_dois:
         return "skip", "already in the file"
+    # only the published version is listed, also when it was retitled
+    if published_dois(c) & bib_dois:
+        return "skip", "preprint of a recorded paper"
     if norm(title) and norm(title) in bib_titles:
         block = bib_titles[norm(title)]
         if (c.get("type") or "") == "posted-content":

@@ -60,7 +60,9 @@ Write one DOI per line to `email-dois.txt`.
 
 The same filters then apply: anything already in lahti.bib by DOI or title,
 any conference abstract, any correction, and anything without LL in the
-author list is dropped, with the reason printed. One exception: when the
+author list is dropped, with the reason printed. Once the peer-reviewed
+version is in lahti.bib, its preprint is never proposed, even under a
+different title: only the final published version is listed. One exception: when the
 title matches a placeholder entry (in press, submitted, preprint, or a
 peer-reviewed entry without a DOI), the published version is not dropped but
 written to `updates.bib`, to complete that entry in place, with the same key.
