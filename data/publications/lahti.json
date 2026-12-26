@@ -1347,7 +1347,8 @@
     },
     "keyword": "bioscience",
     "status": "preprint",
-    "title": "A Bayesian approach to differential prevalence analysis with applications in microbiome studies",
+    "title": "DiPPER: A Bayesian approach to differential prevalence analysis with applications in microbiome studies",
+    "title-short": "DiPPER",
     "type": "article-journal"
   },
   {
@@ -16781,7 +16782,7 @@
     },
     "keyword": "bioscience",
     "status": "preprint",
-    "title": "A unified framework for batch correction and missing data handling in large-scale and single-cell mass spectrometry proteomics",
+    "title": "A unified framework for batch correction and imputation in modern mass spectrometry proteomics",
     "type": "article-journal"
   },
   {
