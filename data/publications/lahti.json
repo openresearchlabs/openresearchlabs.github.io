@@ -4764,6 +4764,7 @@
       ]
     },
     "keyword": "openscience",
+    "note": "Work group member",
     "title": "Approaches to scaling up reproducibility in research organisations",
     "type": "article-journal"
   },
@@ -7335,7 +7336,7 @@
         "given": "Leo"
       }
     ],
-    "container-title": "Proc. 20th international conference on computational methods in systems biology (CMSB). Lecture notes in computer science.",
+    "container-title": "Proc. 20th international conference on computational methods in systems biology (CMSB). Lecture notes in computer science",
     "editor": [
       {
         "family": "Petre",
@@ -7359,7 +7360,8 @@
     "publisher": "Springer Cham.",
     "publisher-place": "Bucharest, Romania, September 14–16",
     "title": "Probabilistic multivariate early warning signals",
-    "type": "paper-conference"
+    "type": "paper-conference",
+    "volume": "13447"
   },
   {
     "DOI": "10.3390/nu14132667",
@@ -11200,7 +11202,7 @@
         "given": "Anna"
       },
       {
-        "family": "Paavolainen",
+        "family": "Paavola",
         "given": "Juho-Matti"
       },
       {
@@ -11226,7 +11228,7 @@
     },
     "keyword": "openscience",
     "note": "Report on the openness of major scientific publishers commissioned by Finnish Ministry of Education and Culture",
-    "publisher": "unknown; Open Science and Research Initiative (ATT)",
+    "publisher": "Open Science and Research Initiative (ATT)",
     "title": "Opening academic publishing: Development and application of systematic evaluation criteria",
     "title-short": "Opening academic publishing",
     "type": "report"
@@ -11391,7 +11393,7 @@
         "given": "Leo"
       }
     ],
-    "container-title": "Advances in intelligent data analysis XVII. Lecture notes in computer science 11191.",
+    "container-title": "Advances in intelligent data analysis XVII. Lecture notes in computer science",
     "id": "Lahti2018ida",
     "issued": {
       "date-parts": [
@@ -11423,7 +11425,7 @@
         "given": "Leo"
       }
     ],
-    "container-title": "Advances in intelligent data analysis XVII. Lecture notes in computer science 11191.",
+    "container-title": "Advances in intelligent data analysis XVII. Lecture notes in computer science",
     "id": "Laitinen2018",
     "issued": {
       "date-parts": [
@@ -11438,7 +11440,8 @@
     "publisher": "Springer",
     "publisher-place": "India",
     "title": "A hierarchical Ornstein-Uhlenbeck model for stochastic time series analysis",
-    "type": "paper-conference"
+    "type": "paper-conference",
+    "volume": "11191"
   },
   {
     "URL": "https://www.gaudeamus.fi/menneisyyden-rakentajat/",
@@ -11573,7 +11576,7 @@
       ]
     },
     "keyword": "openscience",
-    "note": "(in Finnish)",
+    "note": "(in Finnish). Work group member",
     "publisher": "University of Turku; Report",
     "title": "Turun yliopiston avoimen tutkimuksen politiikka / open research policy",
     "type": "report"
@@ -14489,6 +14492,16 @@
       }
     ],
     "id": "LahtiLectures",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ],
+        [
+          2018
+        ]
+      ]
+    },
     "keyword": "openscience",
     "publisher": "Linked at the research homepage",
     "title": "Various lectures broadcasted online",
