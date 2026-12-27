@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One-time back-fill of the `pubclass` field into lahti.bib.
 
-`pubclass` records the Finnish publication classification (A1, A2, A3, A5, B,
+`pubclass` records the Finnish publication classification (A1, A2, A3, A4, B,
 D, E1, G, I1, I2) plus the pre-publication states (preprint, submitted,
 inpress) that structure the manual list of publications.  It is the one piece
 of information the .bib did not already carry, and bib2publist.py needs it to
@@ -20,7 +20,7 @@ BIB = os.path.join(HERE, os.pardir, "lahti.bib")
 # Entries with no counterpart in the manual list, or whose counterpart is
 # prose rather than a citation; classified by hand.
 MANUAL = {
-    "Laitinen2018IDA":    "A5",  # listed under A5 #14 in the manual list
+    "Laitinen2018IDA":    "A4",  # listed under A5 #14 in the manual list
     "Sinkkonen03tr":      "B",   # listed under B #3
     "Lahti10thesis":      "G",   # doctoral thesis
     "Lahti03":            "G",   # M.Sc. thesis
