@@ -30,14 +30,14 @@ PREAMBLES = os.path.join(HERE, "preambles")
 # neither entries nor a preamble are skipped entirely, heading and all.
 LAYOUT = [
     (None,        "A Peer-reviewed scientific articles",
-     ("preprint", "submitted", "inpress", "A1", "A2", "A3", "A5")),
+     ("preprint", "submitted", "inpress", "A1", "A2", "A3", "A4")),
     ("preprint",  "Preprints", None),
     ("submitted", "Submitted", None),
     ("inpress",   "In press / Accepted for publication", None),
     ("A1",        "A1 Original scientific articles", None),
     ("A2",        "A2 Reviews", None),
     ("A3",        "A3 Reviewed contributions to book/other compilations", None),
-    ("A5",        "A5 Reviewed articles in conference publications", None),
+    ("A4",        "A4 Reviewed articles in conference publications", None),
     ("B",         "B Non-refereed scientific articles", None),
     ("D",         "D Publications intended for professional communities", None),
     (None,        "E Publications intended for the general public", ("E1",)),
@@ -69,7 +69,7 @@ SUBSECTIONS = {
 # Sections presented as bullets with the title first; the rest are numbered
 # with the authors first.
 # Every section leads with the title, then the authors and the rest.
-TITLE_FIRST = {"preprint", "submitted", "inpress", "A1", "A2", "A3", "A5",
+TITLE_FIRST = {"preprint", "submitted", "inpress", "A1", "A2", "A3", "A4",
                "B", "D", "E1", "G", "I1", "I2"}
 # Which sections are numbered is a separate question from how an entry is
 # laid out, so this is spelled out rather than derived from TITLE_FIRST.
