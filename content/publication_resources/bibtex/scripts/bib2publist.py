@@ -28,6 +28,8 @@ PREAMBLES = os.path.join(HERE, "preambles")
 # heading that introduces the sections listed in `members`; it is printed only
 # when at least one of those sections has something in it.  Sections with
 # neither entries nor a preamble are skipped entirely, heading and all.
+# An entry with pubclass = {none} is left out of the list on purpose; the
+# website still shows it.
 LAYOUT = [
     (None,        "A Peer-reviewed scientific articles",
      ("preprint", "submitted", "inpress", "A1", "A2", "A3", "A4")),
