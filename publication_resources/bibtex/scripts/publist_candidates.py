@@ -118,7 +118,7 @@ def bib_key(block):
 
 
 PENDING = {"inpress", "submitted", "preprint"}
-PEER_REVIEWED = {"a1", "a2", "a3", "a5"}
+PEER_REVIEWED = {"a1", "a2", "a3", "a4"}
 
 
 def is_placeholder(block):
