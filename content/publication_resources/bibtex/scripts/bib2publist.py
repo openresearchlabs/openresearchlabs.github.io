@@ -15,6 +15,7 @@ the PDF goes via xelatex, which the Unicode in the author names needs.
 """
 import argparse, os, re, shutil, subprocess, sys, unicodedata
 from datetime import date
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BIB = os.path.join(HERE, os.pardir, "lahti.bib")
@@ -345,6 +346,11 @@ def when(e):
     return " ".join(x for x in (mn, yr) if x)
 
 
+def doi_link(doi):
+    """`DOI:10.x/y`, with the identifier linked to its resolver."""
+    return "DOI:[%s](https://doi.org/%s)" % (doi, quote(doi, safe="/:;._-"))
+
+
 def tail(e):
     """The trailing date / ISSN / DOI / URL run, shared by both layouts."""
     out = []
@@ -353,7 +359,7 @@ def tail(e):
     if e["issn"]:
         out.append("ISSN:%s." % e["issn"])
     if e["doi"]:
-        out.append("DOI:%s" % e["doi"])
+        out.append(doi_link(e["doi"]))
     elif e["url"]:
         out.append("URL: <%s>" % e["url"])
     return " ".join(out)
@@ -399,11 +405,13 @@ def render(e, title_first):
     if title_first:
         rest = [au if unmarked(au).endswith(".") else au + "."] if au else []
         if ve:
-            rest.append("*%s.*" % ve + ((" " + lo + ".") if lo else ""))
+            rest.append("*%s.*" % ve.rstrip(".") + ((" " + lo + ".") if lo else ""))
         rest.append(tail(e))
         rest += trailing
         body = " ".join(x for x in rest if x)
-        return "**%s**\n  %s" % (ti, body)
+        # a title needs its own stop, or it runs into the authors in PDF/.docx
+        stop = "" if re.search(r"[.?!][\"'\u201d\u2019)]*$", ti) else "."
+        return "**%s%s**\n  %s" % (ti, stop, body)
 
     parts = []
     if au:
@@ -456,7 +464,7 @@ def short_cite(e):
     bits = [b for b in (who, venue(e), e["year"]) if b]
     out = " ".join(bits[:1]) + (" " + ", ".join(bits[1:]) if len(bits) > 1 else "")
     if e["doi"]:
-        out += ". DOI:%s" % e["doi"]
+        out += ". " + doi_link(e["doi"])
     return out
 
 
@@ -538,7 +546,8 @@ def summary(entries, by_class):
 
     out = ["**Summary**", "",
            "| Section | Entries | First author | Last author |",
-           "|:---|---:|---:|---:|"]
+           # pandoc sets the column widths from the dashes
+           "|:%s|%s:|%s:|%s:|" % ("-" * 54, "-" * 9, "-" * 18, "-" * 18)]
     for kind, heading, (n, first, last, sfirst, slast) in rows:
         if kind == "subtotal":
             out.append("| *%s, combined* | *%d* | *%s* | *%s* |"
@@ -551,7 +560,7 @@ def summary(entries, by_class):
                % (n, cell(first, sfirst), cell(last, slast)))
     out += ["", "First and last author positions count shared ones,",
             "which are listed separately. A combined row totals the sections",
-            "above it and is not added into the total.", ""]
+            "below it and is not added into the total.", ""]
     return out
 
 
@@ -575,7 +584,7 @@ def build(entries, today):
         """A section is worth printing if it has entries or hand-written prose."""
         return bool(by_class.get(cls)) or bool(preamble(cls))
 
-    lines = ["#### List of publications", "",
+    lines = ["# List of publications", "",
              "Leo Lahti %s" % today.strftime("%-d.%-m.%Y"), ""]
     lines += summary(entries, by_class)
     for cls, heading, members in LAYOUT:

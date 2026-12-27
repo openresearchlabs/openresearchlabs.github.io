@@ -83,7 +83,7 @@ def preamble_tokens():
 
 
 def doi_of(text):
-    m = re.search(r"(10\.\d{4,9}/\S+)", text)
+    m = re.search(r"(10\.\d{4,9}/[^\s\]]+)", text)
     if not m:
         return ""
     return re.sub(r"[\\`.,*\]\)]+$", "", m.group(1)).replace("\\_", "_").replace("\\", "").lower()
