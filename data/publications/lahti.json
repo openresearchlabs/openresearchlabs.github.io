@@ -17673,5 +17673,58 @@
     "title": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood: The FinnBrain Birth Cohort Study",
     "title-short": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood",
     "type": "article-journal"
+  },
+  {
+    "DOI": "10.54195/VQRS6851_Ch4.1",
+    "author": [
+      {
+        "family": "Baird",
+        "given": "Ileana"
+      },
+      {
+        "family": "Lahti",
+        "given": "Leo"
+      },
+      {
+        "family": "Hill",
+        "given": "Mark J."
+      },
+      {
+        "family": "Regan",
+        "given": "John"
+      },
+      {
+        "family": "Péter",
+        "given": "Róbert"
+      }
+    ],
+    "chapter-number": "4.1",
+    "container-title": "Building digital humanities: Infrastructures, collaborations, and engagements beyond the North-South divide",
+    "editor": [
+      {
+        "family": "Burrows",
+        "given": "Simon"
+      },
+      {
+        "family": "Baird",
+        "given": "Ileana"
+      }
+    ],
+    "id": "Baird2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "keyword": "dh",
+    "note": "In press.",
+    "page": "530-564",
+    "publisher": "Radboud University Press",
+    "publisher-place": "Nijmegen",
+    "title": "Data visualisation: A tool for collaboration, communication, and engagement",
+    "title-short": "Data visualisation",
+    "type": "chapter"
   }
 ]
