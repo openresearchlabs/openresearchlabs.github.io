@@ -17726,5 +17726,34 @@
     "title": "Data visualisation: A tool for collaboration, communication, and engagement",
     "title-short": "Data visualisation",
     "type": "chapter"
+  },
+  {
+    "author": [
+      {
+        "family": "Isokääntä",
+        "given": "Heidi"
+      },
+      {
+        "family": "Lahti",
+        "given": "Leo"
+      },
+      {
+        "literal": "others"
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "id": "Isokaanta2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "keyword": "bioscience",
+    "note": "Accepted for publication, manuscript JN-2026-1645R2; full author order not yet available.",
+    "status": "in press",
+    "title": "Human milk metabolites are associated with infant gut bacteria and fecal metabolites in an age-dependent manner",
+    "type": "article-journal"
   }
 ]
